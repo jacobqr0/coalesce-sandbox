@@ -1,5 +1,7 @@
-defaultStorageMapping: null
+defaultStorageMapping: SOURCE_LOCATION
 fileVersion: 1
 locations:
-  - BRONZE_LOCATION
   - SOURCE_LOCATION
+  - SILVER_LOCATION
+  - GOLD_LOCATION
+  - BRONZE_LOCATION
