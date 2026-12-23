@@ -1,0 +1,17 @@
+fileVersion: 1
+id: "21"
+mappingDefinitions:
+  BRONZE_LOCATION:
+    database: PRD_COALESCE_DB
+    schema: BRONZE
+  GOLD_LOCATION:
+    database: PRD_COALESCE_DB
+    schema: GOLD
+  SILVER_LOCATION:
+    database: PRD_COALESCE_DB
+    schema: SILVER
+  SOURCE_LOCATION:
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF10
+name: PROD
+type: Environment

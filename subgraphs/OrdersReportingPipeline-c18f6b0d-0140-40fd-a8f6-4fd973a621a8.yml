@@ -1,0 +1,15 @@
+fileVersion: 1
+id: c18f6b0d-0140-40fd-a8f6-4fd973a621a8
+name: Orders Reporting Pipeline
+steps:
+  - 4f9a0e8e-3c9e-41c1-9b7b-a19a88536840
+  - 5ea31567-c097-4262-938c-667a6de6e932
+  - 93a7c76b-fc60-42ac-8abe-ee5dede3b591
+  - 956f1bc0-58b3-4549-b8f5-412f4448dc47
+  - a7e66b34-b716-4c88-9ba4-f0ee41a4d43c
+  - d880bc60-2e92-4501-88a4-1e695cad085a
+  - d92f8cc4-e336-419f-88ba-12f92abadc8a
+  - e26a8883-de6d-4458-aa44-7acb46ec4396
+  - e8ed7592-107e-4dc1-81e6-eb092fcd4bc3
+  - ffa251d2-9798-4930-b697-7044eb69b189
+type: Subgraph
